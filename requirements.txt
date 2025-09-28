@@ -1,0 +1,26 @@
+# Airflow Core and Providers
+apache-airflow-providers-telegram>=4.0.0,<5.0.0
+
+# Data Acquisition & Web Scraping
+yfinance==0.2.38
+ccxt==4.3.74
+requests==2.31.0
+beautifulsoup4==4.12.3
+fredapi==0.5.2
+
+# Data Manipulation & Technical Analysis
+pandas>=2.3.2
+pandas_ta==0.4.71b0
+scipy==1.13.1
+
+# Machine Learning & NLP
+scikit-learn==1.5.0
+xgboost==2.0.3
+statsmodels==0.14.2
+transformers==4.41.1
+
+# PyTorch (CPU-only)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1

@@ -1,0 +1,11 @@
+{"timestamp":"2025-09-28T15:37:10.232476","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T15:37:10.235581","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_tel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T15:37:14.618097Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:14.624142Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:14.635506Z","level":"info","event":"Current task name:fetch_okx_btc","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:14.636235Z","level":"info","event":"Dag name:bitcoin_telegram_analysis","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:17.821151Z","level":"info","event":"Fetched 30 rows","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:17.858972","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T15:37:18.008166Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:18.014112Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T15:37:18.016094Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_okx_btc>","chan":"stdout","logger":"task"}

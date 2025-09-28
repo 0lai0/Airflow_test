@@ -1,0 +1,11 @@
+{"timestamp":"2025-09-28T16:45:09.537738","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T16:45:09.539313","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_rsi.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T16:45:11.135408Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.135759Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.135894Z","level":"info","event":"Current task name:generate_report","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.135969Z","level":"info","event":"Dag name:bitcoin_rsi_analysis","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.138558Z","level":"info","event":"HTML 報告已生成: /opt/airflow/data/btc_report.html","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.138731","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T16:45:11.154127Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.154980Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:45:11.155298Z","level":"info","event":"Task operator:<Task(PythonOperator): generate_report>","chan":"stdout","logger":"task"}

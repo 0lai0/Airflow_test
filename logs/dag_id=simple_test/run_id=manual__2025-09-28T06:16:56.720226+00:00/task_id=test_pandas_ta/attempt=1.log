@@ -1,0 +1,13 @@
+{"timestamp":"2025-09-28T06:17:27.939261","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T06:17:27.942062","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_test.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T06:17:28.061056Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:28.061895Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:28.062351Z","level":"info","event":"Current task name:test_pandas_ta","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:28.062730Z","level":"info","event":"Dag name:simple_test","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:31.849122Z","level":"info","event":"✅ pandas_ta 套件測試成功","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:31.856641Z","level":"info","event":"RSI 測試結果: [100.0, 100.0, 100.0, 100.0]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:31.850225","level":"info","event":"Done. Returned value was: pandas_ta 測試通過","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T06:17:31.856579","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('01998ef7-9f6b-73b8-bb1d-696d75dbde4d'), task_id='test_pandas_ta', dag_id='simple_test', run_id='manual__2025-09-28T06:16:56.720226+00:00', try_number=1, map_index=-1, hostname='8abc9e66383c', context_carrier={}, task=<Task(PythonOperator): test_pandas_ta>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 9, 28, 6, 17, 26, 59260, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/simple_test/runs/manual__2025-09-28T06%3A16%3A56.720226%2B00%3A00/tasks/test_pandas_ta?try_number=1')","logger":"task"}
+{"timestamp":"2025-09-28T06:17:32.136532Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:32.137968Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:32.146524Z","level":"info","event":"Task operator:<Task(PythonOperator): test_pandas_ta>","chan":"stdout","logger":"task"}

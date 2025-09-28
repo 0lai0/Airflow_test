@@ -1,0 +1,11 @@
+{"timestamp":"2025-09-28T16:30:26.698235","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T16:30:26.700526","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_tel.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T16:30:27.008257Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:27.008952Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:27.009499Z","level":"info","event":"Current task name:notify_telegram","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:27.009752Z","level":"info","event":"Dag name:bitcoin_telegram_analysis","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:27.011934","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `get` on Connection from sdk(`airflow.sdk.Connection`) instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":471,"logger":"py.warnings"}
+{"timestamp":"2025-09-28T16:30:27.058975","level":"info","event":"Connection Retrieved 'telegram_default'","logger":"airflow.hooks.base"}
+{"timestamp":"2025-09-28T16:30:28.576785Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:28.578564Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:30:28.579465Z","level":"info","event":"Task operator:<Task(TelegramOperator): notify_telegram>","chan":"stdout","logger":"task"}

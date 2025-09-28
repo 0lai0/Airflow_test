@@ -1,0 +1,21 @@
+{"timestamp":"2025-09-28T14:34:48.294838","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T14:34:48.304570","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_rsi.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T14:35:03.244972Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:03.246369Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:03.247289Z","level":"info","event":"Current task name:fetch_okx_btc","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:03.248319Z","level":"info","event":"Dag name:okx_btc_analysis","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:05.961712Z","level":"info","event":"成功抓取 30 天的 BTC 數據","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:05.975328Z","level":"info","event":"最新日期: 2025-09-28","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:05.986501Z","level":"info","event":"最新價格: $109,652.40","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:06.018107Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:06.062424Z","level":"info","event":"最近5天數據:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.868177Z","level":"info","event":"                open      high       low     close       volume","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.874494Z","level":"info","event":"timestamp","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.874738Z","level":"info","event":"2025-09-24  112004.6  113946.0  111020.0  113303.1  3635.887436","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.874879Z","level":"info","event":"2025-09-25  113303.1  113514.0  108625.1  108990.8  6115.008127","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.875112Z","level":"info","event":"2025-09-26  108990.9  110294.3  108617.3  109639.9  5217.064407","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.875262Z","level":"info","event":"2025-09-27  109640.0  109755.4  109064.9  109630.7  1957.472920","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.875641Z","level":"info","event":"2025-09-28  109630.8  109783.3  109200.0  109652.4  1149.664971","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T14:35:08.984009","level":"info","event":"Done. Returned value was: {'latest_price': 109652.4, 'data_points': 30}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T14:35:08.998146","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019990ba-6e78-790b-a0ad-9aa3c14741b7'), task_id='fetch_okx_btc', dag_id='okx_btc_analysis', run_id='scheduled__2025-09-28T14:20:00+00:00', try_number=2, map_index=-1, hostname='1bc25a02c2fc', context_carrier=None, task=<Task(PythonOperator): fetch_okx_btc>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 9, 28, 14, 34, 22, 880072, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/okx_btc_analysis/runs/scheduled__2025-09-28T14%3A20%3A00%2B00%3A00/tasks/fetch_okx_btc?try_number=2')","logger":"task"}
+{"timestamp":"2025-09-28T14:35:10.388363Z","level":"critical","event":"Process terminated by signal. For more information, see https://airflow.apache.org/docs/apache-airflow/stable/troubleshooting.html#TaskRunner-killed","signal":-9,"signal_name":"SIGKILL","logger":"task"}

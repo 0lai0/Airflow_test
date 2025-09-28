@@ -1,0 +1,19 @@
+{"timestamp":"2025-09-28T07:45:03.180789","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:45:48.262771","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:46:30.867145","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:47:04.906405","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:47:37.421575","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:48:09.532314","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:48:24.375738","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:49:11.103826","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:49:48.690635","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:50:20.725535","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:50:51.436142","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:51:09.015004","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:51:41.773895","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:52:12.301751","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:52:39.461736","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:53:08.377874","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:53:50.499999","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:54:10.238891","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_light.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T07:54:10.245792","level":"info","event":"File /opt/airflow/dags/bitcoin_light.py assumed to contain no DAGs. Skipping.","logger":"airflow.models.dagbag.DagBag"}

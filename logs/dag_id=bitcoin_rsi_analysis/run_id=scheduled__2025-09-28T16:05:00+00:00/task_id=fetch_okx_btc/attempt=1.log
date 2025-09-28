@@ -1,0 +1,23 @@
+{"timestamp":"2025-09-28T16:14:32.776130","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T16:14:32.782313","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/bitcoin_rsi.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T16:14:44.494119Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:44.497126Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:44.500721Z","level":"info","event":"Current task name:fetch_okx_btc","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:44.502607Z","level":"info","event":"Dag name:bitcoin_rsi_analysis","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.135888Z","level":"info","event":"成功抓取 30 天的 BTC 數據","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.148674Z","level":"info","event":"最新日期: 2025-09-28","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.152354Z","level":"info","event":"最新價格: $110,192.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.155863Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.157778Z","level":"info","event":"最近5天數據:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.204778Z","level":"info","event":"                open      high       low     close       volume","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.213321Z","level":"info","event":"timestamp","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.214705Z","level":"info","event":"2025-09-24  112004.6  113946.0  111020.0  113303.1  3635.887436","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.215195Z","level":"info","event":"2025-09-25  113303.1  113514.0  108625.1  108990.8  6115.008127","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.216500Z","level":"info","event":"2025-09-26  108990.9  110294.3  108617.3  109639.9  5217.064407","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.217388Z","level":"info","event":"2025-09-27  109640.0  109755.4  109064.9  109630.7  1957.472920","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.219334Z","level":"info","event":"2025-09-28  109630.8  110399.0  109200.0  110192.1  1398.946467","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:54.347439","level":"info","event":"Done. Returned value was: {'latest_price': 110192.1, 'data_points': 30}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T16:14:54.353992","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('0199911a-b2c3-75be-a88a-80a5d54e979c'), task_id='fetch_okx_btc', dag_id='bitcoin_rsi_analysis', run_id='scheduled__2025-09-28T16:05:00+00:00', try_number=1, map_index=-1, hostname='bec9fa42e23a', context_carrier=None, task=<Task(PythonOperator): fetch_okx_btc>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 9, 28, 16, 14, 31, 882481, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/bitcoin_rsi_analysis/runs/scheduled__2025-09-28T16%3A05%3A00%2B00%3A00/tasks/fetch_okx_btc?try_number=1')","logger":"task"}
+{"timestamp":"2025-09-28T16:14:55.322786Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:55.324723Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T16:14:55.335042Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_okx_btc>","chan":"stdout","logger":"task"}

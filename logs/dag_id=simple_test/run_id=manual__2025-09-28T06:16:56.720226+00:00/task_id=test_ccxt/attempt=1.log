@@ -1,0 +1,13 @@
+{"timestamp":"2025-09-28T06:17:05.915510","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-28T06:17:05.918033","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/simple_test.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-28T06:17:20.293385Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:20.299428Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:20.299929Z","level":"info","event":"Current task name:test_ccxt","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:20.300271Z","level":"info","event":"Dag name:simple_test","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.175823Z","level":"info","event":"✅ CCXT 套件載入成功","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.189997Z","level":"info","event":"✅ OKX 交易所初始化成功","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.190925","level":"info","event":"Done. Returned value was: CCXT 測試通過","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-28T06:17:25.192485","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('01998ef7-9f6a-7558-bcbd-75114db274bd'), task_id='test_ccxt', dag_id='simple_test', run_id='manual__2025-09-28T06:16:56.720226+00:00', try_number=1, map_index=-1, hostname='8abc9e66383c', context_carrier={}, task=<Task(PythonOperator): test_ccxt>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 9, 28, 6, 16, 58, 597429, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/simple_test/runs/manual__2025-09-28T06%3A16%3A56.720226%2B00%3A00/tasks/test_ccxt?try_number=1')","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.410875Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.413178Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-28T06:17:25.413432Z","level":"info","event":"Task operator:<Task(PythonOperator): test_ccxt>","chan":"stdout","logger":"task"}
